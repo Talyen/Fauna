@@ -17,7 +17,7 @@ Fauna is a single-player creature-collecting card battler. Use plain language an
 
 ## Development saves
 
-Development saves are disposable—there are no released player saves to preserve. Do not add migrations, backward compatibility, or legacy reward flows unless explicitly requested. Change save schemas, validation, and development fixtures together, rejecting obsolete saves when the format changes. Preserve current-format resume paths, backup recovery, serialized writes, and shutdown safety (disposal revokes new commands while draining admitted saves).
+Development saves are disposable; there are no released player saves to preserve. Do not add migrations, backward compatibility, or legacy reward flows unless explicitly requested. Change save schemas, validation, and development fixtures together, rejecting obsolete saves when the format changes. Preserve current-format resume paths, backup recovery, serialized writes, and shutdown safety (disposal revokes new commands while draining admitted saves).
 
 ## High-risk invariants
 
@@ -25,9 +25,9 @@ Development saves are disposable—there are no released player saves to preserv
 - **Command & save ownership:** `src/application/` owns commands and save ordering. Presentation consumes committed events and never settles gameplay, grants rewards, or saves previews; animations cannot block command acceptance.
 - **Ability costs:** Every authored ability costs 1 Mana; only explicit gameplay modifiers make plays free ([Content](Docs/CONTENT.md#ability-costs)).
 - **Passive tiers:** Every creature defines all six passive tiers with distinct gameplay effects at each tier (wording or order changes alone do not count); each tier replaces the previous passive.
-- **Card & effect copy:** Effect descriptions never contain periods; use concise clauses. Displayed card descriptions place separate clauses on separate lines without semicolons or slash separators (abilities, passives, talents, Boons, and glossary rules).
+- **Public-facing & card copy:** Never use em dashes in public-facing text. Effect descriptions never contain periods; use concise clauses. Displayed card descriptions place separate clauses on separate lines without semicolons or slash separators (abilities, passives, talents, Boons, and glossary rules).
 - **Player-facing surfaces:** Handle technical failures silently through [shared recovery owners](Docs/UI.md#recovery-owners); keep errors, save/sync status, and troubleshooting controls out of player surfaces and accessible announcements. Avoid taglines, helper text, and secondary labels ([UI copy rule](Docs/UI.md#copy-and-layout)); use [shared layout recipes](Docs/UI.md#shared-layout-recipes), tokens, `ArtCard`, and registered shadcn controls.
-- **Localization:** Keep every enabled language current when player-facing text changes—settle English wording, then translate and semantically review the affected [localization packet](Docs/LOCALIZATION.md#text-change-workflow) before integration.
+- **Localization:** Keep every enabled language current when player-facing text changes: settle English wording, then translate and semantically review the affected [localization packet](Docs/LOCALIZATION.md#text-change-workflow) before integration.
 
 ## Find the owner
 
