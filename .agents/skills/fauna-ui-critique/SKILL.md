@@ -5,12 +5,9 @@ description: Critique rendered Fauna UI changes for composition, copy, artwork i
 
 # Fauna UI critique
 
-Follow the [UI task procedure](../../../Docs/UI.md#required-review) for the applicable evidence tier and completion rules. Inspect the full frame and changed flow before reading the author's rationale. If only source is available, capture the permitted focused preview or report the missing evidence.
+Use this to review rendered Fauna UI changes for visual quality, clarity, and interaction polish.
 
-A critique request calls for findings, not production edits unless the user also requests fixes. If captures omit a relevant state or do not identify their source and conditions, limit conclusions to what they show. A screenshot can establish appearance, but a claim about activation, cancellation or focus return needs exercised interaction evidence.
-
-Apply the [copy and layout rule](../../../Docs/UI.md#copy-and-layout): Avoid taglines, avoid helper text, avoid secondary labels - if a screen needs them to make sense, fix the layout instead.
-
-Assess composition, copy, artwork, contrast, fit and interaction against the requested direction and accepted reference scope. Check computed text/icon colors against the rendered fill, including hover and focus overrides. Preserve useful rules, availability reasons, accessible names and minimum hit areas.
-
-Prioritize findings by player impact. For each finding, identify the screen/state, visible evidence, player consequence and smallest useful correction. Do not invent findings to fill a quota; report when the inspected scope has no actionable defects. Separate observed defects from design hypotheses. After correction, inspect fresh captures independently. Only the user's explicit choice establishes artistic approval.
+- **Inspect rendered evidence:** Follow [UI review](../../../Docs/UI.md#required-review) for the applicable evidence tier. Look at the full frame and changed flows directly (capturing a focused preview if needed), and be clear about what states or interactions were actually observed versus not exercised.
+- **Copy and layout:** Apply the [copy and layout rule](../../../Docs/UI.md#copy-and-layout)—flag unnecessary taglines, helper text, and secondary labels, while making sure useful rules, availability cues, accessible names, and hit areas are preserved.
+- **What to evaluate:** Composition, reading order, viewport fit, artwork integration, contrast (including computed text/icon colors against rendered fills on hover and focus), and interaction clarity against the requested direction and references.
+- **Keep feedback actionable:** Prioritize findings by player impact with the screen/state, what's visible, why it matters, and a concise suggested fix. If the inspected scope looks solid with no meaningful issues, say so. Unless fixes were also requested, focus on findings rather than editing production code.
